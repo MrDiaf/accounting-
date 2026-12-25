@@ -1,0 +1,16 @@
+example_input
+preferred_output
+# Miljö och byggfiler
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Användardata och privata testunderlag ska aldrig in i Git (plan 2.7)
+*.sqlite3
+*.sqlite3-*
+*.log
+.env
+credentials*.json
+token*.json
+tests/private/

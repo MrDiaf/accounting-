@@ -1,0 +1,1182 @@
+{
+"Adress": [
+"Address",
+"ที่อยู่"
+],
+"Aktiv": [
+"Active",
+"ใช้งาน"
+],
+"Aktivera/inaktivera": [
+"Enable/disable",
+"เปิด/ปิดใช้งาน"
+],
+"Alla": [
+"All",
+"ทั้งหมด"
+],
+"Alla godkända konteringsrutor": [
+"All approved posting boxes",
+"กล่องลงบัญชีที่อนุมัติแล้วทั้งหมด"
+],
+"Allt är ett underlag": [
+"Everything is one document",
+"ทั้งหมดเป็นเอกสารเดียว"
+],
+"Andra namn på underlag (komma emellan)": [
+"Other names on documents (comma-separated)",
+"ชื่ออื่นบนเอกสาร (คั่นด้วยจุลภาค)"
+],
+"Ange en fullständig sökväg.": [
+"Enter a full path.",
+"ระบุเส้นทางแบบเต็ม"
+],
+"Antal kopior som behålls": [
+"Number of copies to keep",
+"จำนวนสำเนาที่เก็บไว้"
+],
+"Antal transaktioner": [
+"Number of transactions",
+"จำนวนรายการขาย"
+],
+"Arvode": [
+"Fee",
+"ค่ารับจ้าง"
+],
+"Assisterad – säkra underlag godkänns tillsammans": [
+"Assisted – reliable documents are approved together",
+"กึ่งอัตโนมัติ – อนุมัติเอกสารที่แน่ใจพร้อมกัน"
+],
+"Att göra": [
+"To do",
+"ที่ต้องทำ"
+],
+"Automatisk – bara undantag granskas": [
+"Automatic – only exceptions are reviewed",
+"อัตโนมัติ – ตรวจเฉพาะรายการที่มีปัญหา"
+],
+"Automatiskt": [
+"Automatic",
+"อัตโนมัติ"
+],
+"Avbryt": [
+"Cancel",
+"ยกเลิก"
+],
+"Avbryt avläsningen": [
+"Cancel reading",
+"ยกเลิกการอ่าน"
+],
+"Avläsningen avbröts": [
+"Reading was cancelled",
+"ยกเลิกการอ่านแล้ว"
+],
+"Avläsningen misslyckades": [
+"Reading failed",
+"อ่านเอกสารไม่สำเร็จ"
+],
+"Avläsningen tog för lång tid": [
+"Reading took too long",
+"ใช้เวลาอ่านนานเกินไป"
+],
+"Avvisa": [
+"Reject",
+"ปฏิเสธ"
+],
+"Avvisad": [
+"Rejected",
+"ปฏิเสธแล้ว"
+],
+"Avvisade": [
+"Rejected",
+"ปฏิเสธแล้ว"
+],
+"Bara konteringsrutan": [
+"Posting box only",
+"เฉพาะกล่องลงบัญชี"
+],
+"Bekräfta": [
+"Confirm",
+"ยืนยัน"
+],
+"Belopp": [
+"Amount",
+"จำนวนเงิน"
+],
+"Beloppen är i utländsk valuta och räknas inte om till kronor.": [
+"The amounts are in a foreign currency and are not converted to kronor.",
+"จำนวนเงินเป็นสกุลต่างประเทศและไม่ได้แปลงเป็นโครนา"
+],
+"Beloppet exklusive moms plus momsen stämmer inte med totalen.": [
+"The amount excluding VAT plus the VAT does not match the total.",
+"ยอดก่อนภาษีรวมกับภาษีไม่ตรงกับยอดรวม"
+],
+"Beloppet kunde inte tolkas.": [
+"The amount could not be interpreted.",
+"ไม่สามารถอ่านจำนวนเงินได้"
+],
+"Beskär": [
+"Crop",
+"ครอบตัด"
+],
+"Betalningsmetod": [
+"Payment method",
+"วิธีชำระเงิน"
+],
+"Dagar som loggar sparas": [
+"Days to keep logs",
+"จำนวนวันที่เก็บบันทึก"
+],
+"Dagskassa": [
+"Daily takings",
+"ยอดขายประจำวัน"
+],
+"Databas": [
+"Database",
+"ฐานข้อมูล"
+],
+"Datumet är orimligt.": [
+"The date is not plausible.",
+"วันที่ไม่สมเหตุสมผล"
+],
+"Debet": [
+"Debit",
+"เดบิต"
+],
+"Debet och kredit balanserar inte.": [
+"Debit and credit do not balance.",
+"เดบิตและเครดิตไม่เท่ากัน"
+],
+"Dela upp sidor": [
+"Split pages",
+"แบ่งหน้า"
+],
+"Det finns inga godkända underlag att exportera.": [
+"There are no approved documents to export.",
+"ไม่มีเอกสารที่อนุมัติแล้วให้ส่งออก"
+],
+"Det finns inga godkända underlag.": [
+"There are no approved documents.",
+"ไม่มีเอกสารที่อนุมัติแล้ว"
+],
+"Diagnostik": [
+"Diagnostics",
+"ตรวจสอบระบบ"
+],
+"Differens": [
+"Difference",
+"ผลต่าง"
+],
+"Dina ändringar ersätts, men finns kvar i historiken.": [
+"Your changes are replaced but remain in the history.",
+"การแก้ไขของคุณจะถูกแทนที่ แต่ยังอยู่ในประวัติ"
+],
+"Dokumentdatum": [
+"Document date",
+"วันที่เอกสาร"
+],
+"Dokumentnummer": [
+"Document number",
+"เลขที่เอกสาร"
+],
+"Dokumenttyp": [
+"Document type",
+"ประเภทเอกสาร"
+],
+"Dra en ruta runt det område som ska läsas": [
+"Drag a box around the area to read",
+"ลากกรอบรอบบริเวณที่ต้องการอ่าน"
+],
+"Du": [
+"You",
+"คุณ"
+],
+"En konteringsrad saknar konto.": [
+"A posting line has no account.",
+"มีรายการลงบัญชีที่ไม่มีเลขบัญชี"
+],
+"Ett underlag per sida": [
+"One document per page",
+"หนึ่งเอกสารต่อหน้า"
+],
+"Excel-celler": [
+"Excel cells",
+"เซลล์ Excel"
+],
+"Excel-exporter": [
+"Excel exports",
+"ไฟล์ส่งออก Excel"
+],
+"Excel-fil": [
+"Excel file",
+"ไฟล์ Excel"
+],
+"Exempel: 1-2, 3, 4+6 ger tre underlag.": [
+"Example: 1-2, 3, 4+6 gives three documents.",
+"ตัวอย่าง: 1-2, 3, 4+6 ได้สามเอกสาร"
+],
+"Exklusive moms": [
+"Excluding VAT",
+"ยอดก่อนภาษี"
+],
+"Exportera till Excel": [
+"Export to Excel",
+"ส่งออกไปยัง Excel"
+],
+"Exportmall": [
+"Export template",
+"แม่แบบส่งออก"
+],
+"Fel": [
+"Error",
+"ข้อผิดพลาด"
+],
+"Filen har {n} sidor. Skriv vilka sidor som hör ihop, med komma mellan underlagen.": [
+"The file has {n} pages. Enter which pages belong together, with a comma between documents.",
+"ไฟล์มี {n} หน้า ระบุหน้าที่อยู่ด้วยกัน โดยคั่นแต่ละเอกสารด้วยจุลภาค"
+],
+"Filen kunde inte läsas.": [
+"The file could not be read.",
+"ไม่สามารถอ่านไฟล์ได้"
+],
+"Filen kunde inte sparas. Stäng den i Excel och försök igen.": [
+"The file could not be saved. Close it in Excel and try again.",
+"บันทึกไฟล์ไม่ได้ ปิดไฟล์ใน Excel แล้วลองอีกครั้ง"
+],
+"Filnamn i arkivet": [
+"File name in the archive",
+"ชื่อไฟล์ในคลังเอกสาร"
+],
+"Flera regler matchar lika bra. Välj vilken som ska användas.": [
+"Several rules match equally well. Choose which one to use.",
+"มีหลายกฎที่ตรงเท่ากัน เลือกกฎที่จะใช้"
+],
+"Flik i Excel": [
+"Excel tab",
+"แท็บใน Excel"
+],
+"Fråga varje gång": [
+"Ask every time",
+"ถามทุกครั้ง"
+],
+"Fyll i uppgifterna för hand eller välj Läs igen.": [
+"Fill in the details by hand or choose Read again.",
+"กรอกข้อมูลเองหรือเลือกอ่านอีกครั้ง"
+],
+"Fält": [
+"Field",
+"ช่องข้อมูล"
+],
+"Föregående sida": [
+"Previous page",
+"หน้าก่อน"
+],
+"Företag": [
+"Company",
+"บริษัท"
+],
+"Företag och register": [
+"Company and registers",
+"บริษัทและทะเบียน"
+],
+"Företagsnamn": [
+"Company name",
+"ชื่อบริษัท"
+],
+"Förfallodatum": [
+"Due date",
+"วันครบกำหนด"
+],
+"Förfallodatumet ligger före dokumentdatumet.": [
+"The due date is before the document date.",
+"วันครบกำหนดอยู่ก่อนวันที่เอกสาร"
+],
+"Försäljningstyp": [
+"Type of sale",
+"ประเภทการขาย"
+],
+"Gemensamt godkännande": [
+"Group approval",
+"อนุมัติพร้อมกัน"
+],
+"Godkänd": [
+"Approved",
+"อนุมัติแล้ว"
+],
+"Godkända": [
+"Approved",
+"อนุมัติแล้ว"
+],
+"Godkänn": [
+"Approve",
+"อนุมัติ"
+],
+"Godkänn alla säkra ({n})": [
+"Approve all reliable ({n})",
+"อนุมัติรายการที่แน่ใจทั้งหมด ({n})"
+],
+"Godkänt som verifikation {v}.": [
+"Approved as voucher {v}.",
+"อนุมัติเป็นใบสำคัญเลขที่ {v} แล้ว"
+],
+"Granskas": [
+"In review",
+"กำลังตรวจสอบ"
+],
+"Granskning": [
+"Review",
+"การตรวจสอบ"
+],
+"Historik": [
+"History",
+"ประวัติ"
+],
+"Hämta leverantörer och konton från Excel-fil …": [
+"Import suppliers and accounts from an Excel file …",
+"นำเข้าผู้ขายและบัญชีจากไฟล์ Excel …"
+],
+"Hög säkerhet": [
+"High confidence",
+"ความมั่นใจสูง"
+],
+"Högst prioritet vinner, därefter flest uppfyllda villkor. Vid lika väljer du själv i granskningen.": [
+"The highest priority wins, then the most conditions met. If still tied, you choose during review.",
+"ลำดับความสำคัญสูงสุดก่อน จากนั้นกฎที่ตรงเงื่อนไขมากที่สุด หากเท่ากันคุณเลือกเองตอนตรวจสอบ"
+],
+"Högsta belopp": [
+"Maximum amount",
+"จำนวนเงินสูงสุด"
+],
+"Inga fel hittades.": [
+"No problems were found.",
+"ไม่พบปัญหา"
+],
+"Ingen regel matchade. Konteringsmallen för dokumenttypen används.": [
+"No rule matched. The posting template for the document type is used.",
+"ไม่มีกฎที่ตรง ใช้แม่แบบลงบัญชีตามประเภทเอกสาร"
+],
+"Inköp": [
+"Purchases",
+"ซื้อของ"
+],
+"Inställningar": [
+"Settings",
+"การตั้งค่า"
+],
+"Ja": [
+"Yes",
+"ใช่"
+],
+"Klar för godkännande": [
+"Ready for approval",
+"พร้อมอนุมัติ"
+],
+"Klart": [
+"Done",
+"เสร็จแล้ว"
+],
+"Klicka på papprets fyra hörn": [
+"Click the four corners of the paper",
+"คลิกที่มุมทั้งสี่ของกระดาษ"
+],
+"Klippning och städning": [
+"Haircuts and cleaning",
+"ทำผมและทำความสะอาด"
+],
+"Klistra in bild": [
+"Paste image",
+"วางรูปภาพ"
+],
+"Kod i Excel": [
+"Code in Excel",
+"รหัสใน Excel"
+],
+"Kontant": [
+"Cash",
+"เงินสด"
+],
+"Kontering": [
+"Posting",
+"การลงบัญชี"
+],
+"Konteringen har ett negativt belopp. Byt sida i stället.": [
+"The posting has a negative amount. Switch sides instead.",
+"รายการมียอดติดลบ ให้สลับด้านแทน"
+],
+"Konteringen saknar belopp.": [
+"The posting has no amounts.",
+"รายการลงบัญชียังไม่มีจำนวนเงิน"
+],
+"Konteringens summa skiljer sig från totalbeloppet.": [
+"The posting total differs from the document total.",
+"ยอดลงบัญชีไม่ตรงกับยอดรวมของเอกสาร"
+],
+"Konteringsmall": [
+"Posting template",
+"แม่แบบลงบัญชี"
+],
+"Konteringsmallar": [
+"Posting templates",
+"แม่แบบลงบัญชี"
+],
+"Konteringsregel": [
+"Posting rule",
+"กฎการลงบัญชี"
+],
+"Konteringsregler": [
+"Posting rules",
+"กฎการลงบัญชี"
+],
+"Konto": [
+"Account",
+"บัญชี"
+],
+"Konton": [
+"Accounts",
+"บัญชี"
+],
+"Kontoplan": [
+"Chart of accounts",
+"ผังบัญชี"
+],
+"Kontrast": [
+"Contrast",
+"ความคมชัด"
+],
+"Kontrollera": [
+"Check",
+"ตรวจสอบ"
+],
+"Kontrollera varje ny kopia": [
+"Check every new copy",
+"ตรวจสอบสำเนาใหม่ทุกครั้ง"
+],
+"Kontrollerna hittade fel. Ska underlaget godkännas ändå?": [
+"The checks found problems. Approve the document anyway?",
+"พบข้อผิดพลาดจากการตรวจสอบ ต้องการอนุมัติเอกสารหรือไม่"
+],
+"Kopian kunde inte läsas. Lösenordet är fel eller filen skadad.": [
+"The copy could not be read. The password is wrong or the file is damaged.",
+"อ่านสำเนาไม่ได้ รหัสผ่านผิดหรือไฟล์เสียหาย"
+],
+"Kopian är hel.": [
+"The copy is intact.",
+"สำเนาสมบูรณ์"
+],
+"Kopiera automatiskt": [
+"Back up automatically",
+"สำรองข้อมูลอัตโนมัติ"
+],
+"Kopiera nu": [
+"Back up now",
+"สำรองข้อมูลตอนนี้"
+],
+"Kopiera underlag till arkivet": [
+"Copy documents to the archive",
+"คัดลอกเอกสารไปยังคลังเอกสาร"
+],
+"Kort": [
+"Card",
+"บัตร"
+],
+"Kredit": [
+"Credit",
+"เครดิต"
+],
+"Kryptera med lösenord": [
+"Encrypt with a password",
+"เข้ารหัสด้วยรหัสผ่าน"
+],
+"Kund": [
+"Customer",
+"ลูกค้า"
+],
+"Kundfaktura": [
+"Customer invoice",
+"ใบแจ้งหนี้ลูกค้า"
+],
+"Kvitto": [
+"Receipt",
+"ใบเสร็จ"
+],
+"Leverantör": [
+"Supplier",
+"ผู้ขาย"
+],
+"Leverantörens standardkonto": [
+"The supplier's default account",
+"บัญชีเริ่มต้นของผู้ขาย"
+],
+"Leverantörer": [
+"Suppliers",
+"ผู้ขาย"
+],
+"Leverantörsfaktura": [
+"Supplier invoice",
+"ใบแจ้งหนี้จากผู้ขาย"
+],
+"Ljusstyrka": [
+"Brightness",
+"ความสว่าง"
+],
+"Loggfiler": [
+"Log files",
+"ไฟล์บันทึก"
+],
+"Loggnivå": [
+"Log level",
+"ระดับการบันทึก"
+],
+"Lägg till rad": [
+"Add row",
+"เพิ่มแถว"
+],
+"Lägsta belopp": [
+"Minimum amount",
+"จำนวนเงินต่ำสุด"
+],
+"Längsta tid per underlag (sekunder)": [
+"Maximum time per document (seconds)",
+"เวลาสูงสุดต่อเอกสาร (วินาที)"
+],
+"Läs igen": [
+"Read again",
+"อ่านอีกครั้ง"
+],
+"Läs även thailändsk text (långsammare)": [
+"Also read Thai text (slower)",
+"อ่านข้อความภาษาไทยด้วย (ช้าลง)"
+],
+"Läser underlaget …": [
+"Reading the document …",
+"กำลังอ่านเอกสาร …"
+],
+"Lösenord": [
+"Password",
+"รหัสผ่าน"
+],
+"Lösenord för säkerhetskopian": [
+"Password for the backup",
+"รหัสผ่านสำหรับข้อมูลสำรอง"
+],
+"Lösenorden är inte lika.": [
+"The passwords do not match.",
+"รหัสผ่านไม่ตรงกัน"
+],
+"Lösenordet sparas inte. Utan lösenordet kan en krypterad kopia inte återställas. Med kryptering på frågar programmet efter lösenordet när en kopia ska göras.": [
+"The password is not stored. An encrypted copy cannot be restored without it. With encryption on, the program asks for the password whenever a copy is due.",
+"โปรแกรมไม่เก็บรหัสผ่าน หากไม่มีรหัสผ่านจะกู้คืนสำเนาที่เข้ารหัสไม่ได้ เมื่อเปิดการเข้ารหัส โปรแกรมจะถามรหัสผ่านทุกครั้งที่สำรองข้อมูล"
+],
+"Mall A – befintlig arbetsbok": [
+"Template A – existing workbook",
+"แม่แบบ A – สมุดงานเดิม"
+],
+"Mall B – standardiserad": [
+"Template B – standardised",
+"แม่แบบ B – มาตรฐาน"
+],
+"Manuell": [
+"Manual",
+"ด้วยตนเอง"
+],
+"Manuell registrering": [
+"Manual entry",
+"ลงรายการเอง"
+],
+"Manuell registrering utan digitalt underlag.": [
+"Manual entry without a digital document.",
+"ลงรายการเองโดยไม่มีเอกสารดิจิทัล"
+],
+"Manuell – godkänn varje underlag": [
+"Manual – approve each document",
+"ด้วยตนเอง – อนุมัติทีละเอกสาร"
+],
+"Mapp": [
+"Folder",
+"โฟลเดอร์"
+],
+"Mappar i arkivet": [
+"Folders in the archive",
+"โฟลเดอร์ในคลังเอกสาร"
+],
+"Mappar och filnamn får innehålla {year}, {month}, {type}, {date}, {supplier} och {id}. Filnamnet måste innehålla {id}.": [
+"Folders and file names may contain {year}, {month}, {type}, {date}, {supplier} and {id}. The file name must contain {id}.",
+"โฟลเดอร์และชื่อไฟล์ใช้ {year}, {month}, {type}, {date}, {supplier} และ {id} ได้ ชื่อไฟล์ต้องมี {id}"
+],
+"Matförsäljning": [
+"Food sales",
+"ขายอาหาร"
+],
+"Mer": [
+"More",
+"เพิ่มเติม"
+],
+"Moms": [
+"VAT",
+"ภาษีมูลค่าเพิ่ม"
+],
+"Moms 12 %": [
+"VAT 12%",
+"ภาษี 12 %"
+],
+"Moms 25 %": [
+"VAT 25%",
+"ภาษี 25 %"
+],
+"Moms 6 %": [
+"VAT 6%",
+"ภาษี 6 %"
+],
+"Moms per sats": [
+"VAT by rate",
+"ภาษีตามอัตรา"
+],
+"Momsbeloppet stämmer inte med momssatsen.": [
+"The VAT amount does not match the VAT rate.",
+"จำนวนภาษีไม่ตรงกับอัตราภาษี"
+],
+"Momsen motsvarar ingen enskild momssats. Kontrollera om underlaget har flera satser.": [
+"The VAT does not match any single rate. Check whether the document has several rates.",
+"ภาษีไม่ตรงกับอัตราใดอัตราหนึ่ง ตรวจสอบว่าเอกสารมีหลายอัตราหรือไม่"
+],
+"Momsen per sats stämmer inte med den totala momsen.": [
+"The VAT by rate does not match the total VAT.",
+"ภาษีตามอัตราไม่ตรงกับภาษีรวม"
+],
+"Momsen är högre än 25 procent.": [
+"The VAT is higher than 25 percent.",
+"ภาษีสูงกว่า 25 เปอร์เซ็นต์"
+],
+"Momssats": [
+"VAT rate",
+"อัตราภาษี"
+],
+"Mycket osäker eller saknas": [
+"Very uncertain or missing",
+"ไม่แน่ใจมากหรือไม่มีข้อมูล"
+],
+"Namn": [
+"Name",
+"ชื่อ"
+],
+"Namnen används för att skilja det egna företaget från leverantören på ett underlag.": [
+"The names are used to tell your own company from the supplier on a document.",
+"ใช้ชื่อเหล่านี้แยกบริษัทของตนเองออกจากผู้ขายบนเอกสาร"
+],
+"Nej": [
+"No",
+"ไม่"
+],
+"Netto": [
+"Net",
+"ยอดสุทธิ"
+],
+"Netto 0 %": [
+"Net 0%",
+"ยอดสุทธิ 0 %"
+],
+"Netto 12 %": [
+"Net 12%",
+"ยอดสุทธิ 12 %"
+],
+"Netto 25 %": [
+"Net 25%",
+"ยอดสุทธิ 25 %"
+],
+"Netto 6 %": [
+"Net 6%",
+"ยอดสุทธิ 6 %"
+],
+"Nollställ": [
+"Reset",
+"รีเซ็ต"
+],
+"Nollställ bilden innan du beskär en upprätad bild.": [
+"Reset the image before cropping a straightened one.",
+"รีเซ็ตรูปก่อนครอบตัดรูปที่ปรับตรงแล้ว"
+],
+"Nollställ bilden innan du rätar upp den.": [
+"Reset the image before straightening it.",
+"รีเซ็ตรูปก่อนปรับให้ตรง"
+],
+"Nuvarande uppgifter flyttas till en egen mapp och raderas inte. Programmet stängs efteråt.": [
+"Current data is moved to a separate folder, not deleted. The program closes afterwards.",
+"ข้อมูลปัจจุบันจะถูกย้ายไปโฟลเดอร์แยก ไม่ถูกลบ โปรแกรมจะปิดหลังจากนั้น"
+],
+"Ny avläsning": [
+"New reading",
+"การอ่านใหม่"
+],
+"Ny regel": [
+"New rule",
+"กฎใหม่"
+],
+"Nyckelord": [
+"Keyword",
+"คำสำคัญ"
+],
+"Nytt värde": [
+"New value",
+"ค่าใหม่"
+],
+"Nästa sida": [
+"Next page",
+"หน้าถัดไป"
+],
+"OCR-modeller": [
+"OCR models",
+"โมเดล OCR"
+],
+"OCR-referens": [
+"OCR reference",
+"เลขอ้างอิง OCR"
+],
+"Organisationsnummer": [
+"Organisation number",
+"เลขทะเบียนนิติบุคคล"
+],
+"Organisationsnumret har fel kontrollsiffra.": [
+"The organisation number has an invalid check digit.",
+"เลขตรวจสอบของเลขทะเบียนไม่ถูกต้อง"
+],
+"Originaldokument": [
+"Original documents",
+"เอกสารต้นฉบับ"
+],
+"Originalet kunde inte visas.": [
+"The original could not be shown.",
+"แสดงต้นฉบับไม่ได้"
+],
+"Osäker avläsning": [
+"Uncertain reading",
+"การอ่านไม่แน่นอน"
+],
+"Prioritet": [
+"Priority",
+"ลำดับความสำคัญ"
+],
+"Prioritet (högst vinner)": [
+"Priority (highest wins)",
+"ลำดับความสำคัญ (สูงสุดก่อน)"
+],
+"Programmet kunde inte starta.": [
+"The program could not start.",
+"โปรแกรมเริ่มทำงานไม่ได้"
+],
+"Programmet är redan öppet.": [
+"The program is already open.",
+"โปรแกรมเปิดอยู่แล้ว"
+],
+"Rabatt": [
+"Discount",
+"ส่วนลด"
+],
+"Rabatten verkar ha lästs in som moms. Kontrollera raden Varav moms.": [
+"The discount seems to have been read as VAT. Check the line \"Varav moms\".",
+"ดูเหมือนว่าส่วนลดถูกอ่านเป็นภาษี ตรวจสอบบรรทัด Varav moms"
+],
+"Radera": [
+"Delete",
+"ลบ"
+],
+"Regel": [
+"Rule",
+"กฎ"
+],
+"Regel (antal uppfyllda villkor)": [
+"Rule (number of conditions met)",
+"กฎ (จำนวนเงื่อนไขที่ตรง)"
+],
+"Regeln behöver ett namn, minst ett villkor samt minst en debetrad och en kreditrad med konto.": [
+"The rule needs a name, at least one condition, and at least one debit and one credit line with an account.",
+"กฎต้องมีชื่อ อย่างน้อยหนึ่งเงื่อนไข และรายการเดบิตกับเครดิตที่มีบัญชีอย่างน้อยอย่างละหนึ่งแถว"
+],
+"Register": [
+"Registers",
+"ทะเบียน"
+],
+"Registren kunde inte sparas. Kontrollera att namn och koder är unika och att konton har fyra siffror.": [
+"The registers could not be saved. Check that names and codes are unique and that accounts have four digits.",
+"บันทึกทะเบียนไม่ได้ ตรวจสอบว่าชื่อและรหัสไม่ซ้ำกันและบัญชีมีสี่หลัก"
+],
+"Registrera manuellt": [
+"Enter manually",
+"ลงรายการเอง"
+],
+"Regler": [
+"Rules",
+"กฎ"
+],
+"Regler efter korrigering": [
+"Rules after corrections",
+"กฎหลังการแก้ไข"
+],
+"Regler som matchade": [
+"Rules that matched",
+"กฎที่ตรง"
+],
+"Returer": [
+"Returns",
+"คืนสินค้า"
+],
+"Rotera åt höger": [
+"Rotate right",
+"หมุนขวา"
+],
+"Rotera åt vänster": [
+"Rotate left",
+"หมุนซ้าย"
+],
+"Räkenskapsår": [
+"Fiscal year",
+"ปีบัญชี"
+],
+"Räkenskapsårets första dag (ÅÅÅÅ-MM-DD)": [
+"First day of the fiscal year (YYYY-MM-DD)",
+"วันแรกของปีบัญชี (ปปปป-ดด-วว)"
+],
+"Räkenskapsårets första dag måste skrivas som ÅÅÅÅ-MM-DD.": [
+"The first day of the fiscal year must be written as YYYY-MM-DD.",
+"วันแรกของปีบัญชีต้องเขียนเป็น ปปปป-ดด-วว"
+],
+"Räta upp": [
+"Straighten",
+"ปรับให้ตรง"
+],
+"Sida": [
+"Side",
+"ด้าน"
+],
+"Sidorna kunde inte tolkas. Varje sida får bara förekomma en gång.": [
+"The pages could not be interpreted. Each page may only appear once.",
+"อ่านเลขหน้าไม่ได้ แต่ละหน้าใช้ได้เพียงครั้งเดียว"
+],
+"Ska alla ändringar ersättas med den ursprungliga avläsningen?": [
+"Replace all changes with the original reading?",
+"แทนที่การแก้ไขทั้งหมดด้วยผลการอ่านเดิมหรือไม่"
+],
+"Ska en rapport sparas? Den innehåller inga bokföringsuppgifter.": [
+"Save a report? It contains no accounting data.",
+"บันทึกรายงานหรือไม่ รายงานไม่มีข้อมูลบัญชี"
+],
+"Ska kopian ersätta programmets nuvarande uppgifter?": [
+"Replace the program's current data with this copy?",
+"ใช้สำเนานี้แทนข้อมูลปัจจุบันของโปรแกรมหรือไม่"
+],
+"Ska programmet föreslå samma kontering nästa gång?": [
+"Suggest the same posting next time?",
+"ให้โปรแกรมเสนอการลงบัญชีแบบเดียวกันครั้งหน้าหรือไม่"
+],
+"Ska regeln raderas?": [
+"Delete the rule?",
+"ลบกฎนี้หรือไม่"
+],
+"Ska underlaget läsas igen?": [
+"Read the document again?",
+"อ่านเอกสารอีกครั้งหรือไม่"
+],
+"Skriv ut": [
+"Print",
+"พิมพ์"
+],
+"Spara": [
+"Save",
+"บันทึก"
+],
+"Spara aldrig": [
+"Never save",
+"ไม่บันทึก"
+],
+"Spara automatiskt": [
+"Save automatically",
+"บันทึกอัตโนมัติ"
+],
+"Spara rapport": [
+"Save report",
+"บันทึกรายงาน"
+],
+"Spara som PDF": [
+"Save as PDF",
+"บันทึกเป็น PDF"
+],
+"Språk": [
+"Language",
+"ภาษา"
+],
+"Språk, OCR och lagringsplatser börjar gälla nästa gång programmet startas. Befintliga filer flyttas inte.": [
+"Language, OCR and storage locations take effect the next time the program starts. Existing files are not moved.",
+"ภาษา OCR และที่เก็บข้อมูลจะมีผลเมื่อเปิดโปรแกรมครั้งต่อไป ไฟล์เดิมจะไม่ถูกย้าย"
+],
+"Standardkonto": [
+"Default account",
+"บัญชีเริ่มต้น"
+],
+"Status": [
+"Status",
+"สถานะ"
+],
+"Stäng": [
+"Close",
+"ปิด"
+],
+"Säkerhetskopian kunde inte skapas. Kontrollera mappen och ledigt utrymme.": [
+"The backup could not be created. Check the folder and free space.",
+"สร้างข้อมูลสำรองไม่ได้ ตรวจสอบโฟลเดอร์และพื้นที่ว่าง"
+],
+"Säkerhetskopian är återställd. Starta programmet igen.": [
+"The backup has been restored. Start the program again.",
+"กู้คืนข้อมูลสำรองแล้ว เปิดโปรแกรมอีกครั้ง"
+],
+"Säkerhetskopior": [
+"Backups",
+"ข้อมูลสำรอง"
+],
+"Ta bort alla bildjusteringar": [
+"Remove all image adjustments",
+"ลบการปรับรูปทั้งหมด"
+],
+"Ta bort rad": [
+"Remove row",
+"ลบแถว"
+],
+"Telefon": [
+"Phone",
+"โทรศัพท์"
+],
+"Text och OCR": [
+"Text and OCR",
+"ข้อความและ OCR"
+],
+"Textutvinning": [
+"Text extraction",
+"ดึงข้อความ"
+],
+"Tid": [
+"Time",
+"เวลา"
+],
+"Tidigare värde": [
+"Previous value",
+"ค่าเดิม"
+],
+"Timmar mellan kopiorna": [
+"Hours between copies",
+"จำนวนชั่วโมงระหว่างการสำรอง"
+],
+"Tomma konteringsrutor": [
+"Blank posting boxes",
+"กล่องลงบัญชีเปล่า"
+],
+"Totalbelopp": [
+"Total amount",
+"ยอดรวม"
+],
+"UTVECKLING": [
+"DEVELOPMENT",
+"โหมดพัฒนา"
+],
+"UTVECKLINGSMILJÖ – testdata, inte riktig bokföring": [
+"DEVELOPMENT ENVIRONMENT – test data, not real bookkeeping",
+"โหมดพัฒนา – ข้อมูลทดสอบ ไม่ใช่บัญชีจริง"
+],
+"Underlag": [
+"Document",
+"เอกสาร"
+],
+"Underlag i utländsk valuta exporterades utan omräkning till kronor.": [
+"Documents in foreign currency were exported without conversion to kronor.",
+"เอกสารสกุลเงินต่างประเทศถูกส่งออกโดยไม่แปลงเป็นโครนา"
+],
+"Underlag med kontering": [
+"Document with posting",
+"เอกสารพร้อมการลงบัญชี"
+],
+"Uppgift saknas:": [
+"Missing information:",
+"ข้อมูลที่ขาด:"
+],
+"Upprepa lösenordet": [
+"Repeat the password",
+"พิมพ์รหัสผ่านอีกครั้ง"
+],
+"Urklipp innehåller ingen bild.": [
+"The clipboard contains no image.",
+"ไม่มีรูปภาพในคลิปบอร์ด"
+],
+"Utskriften misslyckades.": [
+"Printing failed.",
+"พิมพ์ไม่สำเร็จ"
+],
+"Valuta": [
+"Currency",
+"สกุลเงิน"
+],
+"Varugrupper": [
+"Product groups",
+"กลุ่มสินค้า"
+],
+"Verifikation": [
+"Voucher",
+"ใบสำคัญ"
+],
+"Verifikationsnumret hör till ett annat räkenskapsår. Datumet kan inte flyttas dit.": [
+"The voucher number belongs to another fiscal year. The date cannot be moved there.",
+"เลขที่ใบสำคัญอยู่ในปีบัญชีอื่น ย้ายวันที่ไปไม่ได้"
+],
+"Vidarefakturering": [
+"Re-invoicing",
+"ค่าของขายต่อ"
+],
+"Vill du skriva ut eller spara som PDF?": [
+"Do you want to print or save as PDF?",
+"ต้องการพิมพ์หรือบันทึกเป็น PDF"
+],
+"Villkor": [
+"Conditions",
+"เงื่อนไข"
+],
+"Välj Excel-fil": [
+"Choose Excel file",
+"เลือกไฟล์ Excel"
+],
+"Välj Läs igen för att läsa av den justerade bilden.": [
+"Choose Read again to read the adjusted image.",
+"เลือกอ่านอีกครั้งเพื่ออ่านรูปที่ปรับแล้ว"
+],
+"Välj annan fil …": [
+"Choose another file …",
+"เลือกไฟล์อื่น …"
+],
+"Välj ett underlag först.": [
+"Select a document first.",
+"เลือกเอกสารก่อน"
+],
+"Välj regel": [
+"Choose rule",
+"เลือกกฎ"
+],
+"Välj regel …": [
+"Choose rule …",
+"เลือกกฎ …"
+],
+"Välj säkerhetskopia": [
+"Choose backup",
+"เลือกข้อมูลสำรอง"
+],
+"Välj underlag": [
+"Choose documents",
+"เลือกเอกสาร"
+],
+"Väntar": [
+"Waiting",
+"รอ"
+],
+"Värdet i fältet {f} kunde inte tolkas och sparades inte.": [
+"The value in the field {f} could not be interpreted and was not saved.",
+"อ่านค่าในช่อง {f} ไม่ได้และไม่ได้บันทึก"
+],
+"Z-rapport": [
+"Z report",
+"รายงาน Z"
+],
+"enda träffen": [
+"only match",
+"ตรงเพียงกฎเดียว"
+],
+"flest uppfyllda villkor": [
+"most conditions met",
+"ตรงเงื่อนไขมากที่สุด"
+],
+"högst prioritet": [
+"highest priority",
+"ลำดับความสำคัญสูงสุด"
+],
+"tomma villkor används inte": [
+"empty conditions are ignored",
+"เงื่อนไขว่างจะไม่ถูกใช้"
+],
+"vald av dig": [
+"chosen by you",
+"คุณเลือกเอง"
+],
+"{a} leverantörer och {b} konton lades till.": [
+"{a} suppliers and {b} accounts were added.",
+"เพิ่มผู้ขาย {a} รายและบัญชี {b} บัญชีแล้ว"
+],
+"{f} finns redan i programmet.": [
+"{f} is already in the program.",
+"{f} มีอยู่ในโปรแกรมแล้ว"
+],
+"{f} har ett format som inte stöds.": [
+"{f} has an unsupported format.",
+"{f} เป็นรูปแบบที่ไม่รองรับ"
+],
+"{f} kunde inte läsas.": [
+"{f} could not be read.",
+"อ่าน {f} ไม่ได้"
+],
+"{n} underlag godkändes.": [
+"{n} documents were approved.",
+"อนุมัติ {n} เอกสารแล้ว"
+],
+"{n} underlag väntar. Godkänn eller avvisa det aktuella först.": [
+"{n} documents are waiting. Approve or reject the current one first.",
+"มี {n} เอกสารรออยู่ อนุมัติหรือปฏิเสธเอกสารปัจจุบันก่อน"
+],
+"{n} verifikationer exporterades. Ska filen öppnas?": [
+"{n} vouchers were exported. Open the file?",
+"ส่งออก {n} ใบสำคัญแล้ว เปิดไฟล์หรือไม่"
+],
+"Ändra": [
+"Edit",
+"แก้ไข"
+],
+"Ändrat av": [
+"Changed by",
+"แก้ไขโดย"
+],
+"Ändringshistorik": [
+"Change history",
+"ประวัติการแก้ไข"
+],
+"Återställ det tidigare värdet": [
+"Restore the previous value",
+"คืนค่าเดิม"
+],
+"Återställ hela den ursprungliga avläsningen": [
+"Restore the entire original reading",
+"คืนผลการอ่านเดิมทั้งหมด"
+],
+"Återställ …": [
+"Restore …",
+"กู้คืน …"
+],
+"Återställning": [
+"Restoration",
+"การคืนค่า"
+],
+"Återställningen misslyckades. Tidigare uppgifter finns kvar i datamappen.": [
+"The restore failed. The earlier data is still in the data folder.",
+"กู้คืนไม่สำเร็จ ข้อมูลเดิมยังอยู่ในโฟลเดอร์ข้อมูล"
+],
+"Öppna datamappen": [
+"Open the data folder",
+"เปิดโฟลเดอร์ข้อมูล"
+],
+"Öppna en fil, dra hit den eller klistra in en bild.": [
+"Open a file, drag it here or paste an image.",
+"เปิดไฟล์ ลากไฟล์มาที่นี่ หรือวางรูปภาพ"
+],
+"Öppna fil": [
+"Open file",
+"เปิดไฟล์"
+],
+"Öppna igen": [
+"Reopen",
+"เปิดใหม่"
+],
+"Datumet är mer än två år gammalt. Kontrollera årtalet.": [
+"The date is more than two years old. Check the year.",
+"วันที่เก่ากว่าสองปี ตรวจสอบปี"
+]
+}
