@@ -1,19 +1,46 @@
-﻿# Installerar Accountant App på Windows 11.
-#   powershell -ExecutionPolicy Bypass -File install.ps1
+﻿# Installerar eller reparerar Accountant App på Windows. Kan köras hur många gånger som helst.
+# Dubbelklicka på install.cmd, eller kör: powershell -ExecutionPolicy Bypass -File install.ps1
+# Datorns egen Python används aldrig: uv hämtar en egen till .tools, med rätt version för beroendena.
 $ErrorActionPreference = 'Stop'
+$ProgressPreference = 'SilentlyContinue'    # förloppsvisningen gör hämtningen mycket långsam i PowerShell 5
 Set-Location $PSScriptRoot
 function Run { param([string]$Exe, [string[]]$Arguments) & $Exe @Arguments; if ($LASTEXITCODE -ne 0) { throw "Kommandot misslyckades: $Exe $Arguments" } }
 
-if (-not (Test-Path '.venv\Scripts\python.exe')) {
-    if (Get-Command py -ErrorAction SilentlyContinue) { Run 'py' @('-3', '-m', 'venv', '.venv') }
-    elseif (Get-Command python -ErrorAction SilentlyContinue) { Run 'python' @('-m', 'venv', '.venv') }
-    else { throw 'Python 3.12 eller nyare krävs. Installera från python.org.' }
+# Samma versioner står i install.sh.
+$uvVersion = '0.14.0'
+$uvHash = '4599e5fcab7f4eb1c1524c2ead0a95f825971b5d32015cdc22477193b4b7e27f'
+$pythonVersion = '3.12.16'
+
+$tools = Join-Path $PSScriptRoot '.tools'
+$uv = Join-Path $tools "uv-$uvVersion\uv.exe"
+$env:UV_PYTHON_INSTALL_DIR = Join-Path $tools 'python'
+$env:UV_CACHE_DIR = Join-Path $tools 'cache'
+$env:UV_LINK_MODE = 'copy'                  # hårda länkar fungerar inte i OneDrive-mappar
+$env:UV_NO_CONFIG = '1'
+
+if (-not (Test-Path $uv)) {
+    Write-Host 'Hämtar installationsverktyget ...'
+    New-Item -ItemType Directory -Force $tools | Out-Null
+    $zip = Join-Path $tools 'uv.zip'
+    [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+    Invoke-WebRequest -UseBasicParsing -OutFile $zip "https://github.com/astral-sh/uv/releases/download/$uvVersion/uv-x86_64-pc-windows-msvc.zip"
+    if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne $uvHash) { Remove-Item $zip; throw 'Den hämtade filen är skadad. Försök igen.' }
+    Expand-Archive $zip (Split-Path $uv) -Force
+    Remove-Item $zip
 }
+
+# En miljö som saknas, är trasig eller har fel Python-version byggs om.
 $python = Join-Path $PSScriptRoot '.venv\Scripts\python.exe'
-& $python -c 'import sys; sys.exit(sys.version_info < (3, 12))'
-if ($LASTEXITCODE -ne 0) { throw 'Python 3.12 eller nyare krävs.' }
-Run $python @('-m', 'pip', 'install', '--upgrade', 'pip', '-q')
-Run $python @('-m', 'pip', 'install', '-r', 'requirements.txt')
+$usable = $false
+if (Test-Path $python) {
+    try { & $python -c 'import sys; sys.exit(sys.version_info[:2] != (3, 12))'; $usable = $LASTEXITCODE -eq 0 } catch { }
+}
+if (-not $usable) {
+    $id = "cpython-$pythonVersion-windows-x86_64-none"
+    Run $uv @('python', 'install', $id, '--no-bin', '--no-registry')
+    Run $uv @('venv', '--clear', '--force', '--no-project', '--managed-python', '--python', $id, '.venv')
+}
+Run $uv @('pip', 'install', '--python', $python, '--only-binary', ':all:', '--require-hashes', '-r', 'requirements.lock')
 Run $python @('-m', 'accountant', '--init')
 Run $python @('-m', 'accountant', '--check')
 
@@ -25,4 +52,5 @@ foreach ($folder in @([Environment]::GetFolderPath('Desktop'), [Environment]::Ge
     $link.WorkingDirectory = $PSScriptRoot
     $link.Save()
 }
+if (Test-Path $env:UV_CACHE_DIR) { Remove-Item -Recurse -Force $env:UV_CACHE_DIR -ErrorAction SilentlyContinue }
 Write-Host 'Klart. Starta programmet från skrivbordet eller Start-menyn.'

@@ -19,6 +19,8 @@ REQUIREMENTS = Path(__file__).resolve().parents[1] / "requirements.txt"
 def packages() -> dict[str, str]:
     out = {}
     for line in REQUIREMENTS.read_text().splitlines():
+        if "win32" in line and sys.platform != "win32":
+            continue
         if name := re.match(r"[A-Za-z0-9_-]+", line):
             try:
                 out[name[0]] = importlib.metadata.version(name[0])
