@@ -4,7 +4,8 @@ from pathlib import Path
 
 import pytest
 from conftest import FakeWorker, cells
-from PySide6.QtWidgets import QApplication, QLabel
+from PySide6.QtGui import QColor, QPalette
+from PySide6.QtWidgets import QApplication, QComboBox, QLabel, QMenu, QSpinBox, QTabWidget
 from test_workflow import RECEIPT, image
 
 from accountant.config import DEV, Config
@@ -166,3 +167,23 @@ def test_pdf_output(app, window, tmp_path):
         text = "".join(p.get_textpage().get_text_bounded() for p in pdf)
         pdf.close()
         assert "4010" in text and "Debet" in text and ("100" in text) == (name != "blank"), name
+
+
+def test_menus_are_readable_when_the_computer_uses_dark_mode(app):
+    before, sheet, style = app.palette(), app.styleSheet(), app.style().name()
+    scheme = app.styleHints().colorScheme()
+    try:
+        app.setPalette(QPalette(QColor("#202020")))
+        main.apply_theme(app)
+        box = QComboBox()
+        for widget in (QMenu(), box, box.view(), QSpinBox(), QTabWidget()):
+            widget.ensurePolished()
+            colors = widget.palette()
+            for back, front in ((QPalette.Window, QPalette.WindowText), (QPalette.Base, QPalette.Text),
+                                (QPalette.Button, QPalette.ButtonText), (QPalette.Highlight, QPalette.HighlightedText)):
+                assert colors.color(back).lightness() - colors.color(front).lightness() > 120, (type(widget), back)
+    finally:
+        app.setStyleSheet(sheet)
+        app.setStyle(style)
+        app.styleHints().setColorScheme(scheme)
+        app.setPalette(before)

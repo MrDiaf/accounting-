@@ -7,7 +7,7 @@ from datetime import date
 from pathlib import Path
 
 from PySide6.QtCore import Qt, QThread, QTimer, QUrl, Signal
-from PySide6.QtGui import QAction, QDesktopServices, QGuiApplication, QImage, QKeySequence
+from PySide6.QtGui import QAction, QColor, QDesktopServices, QGuiApplication, QImage, QKeySequence, QPalette
 from PySide6.QtWidgets import (QApplication, QComboBox, QFileDialog, QFrame, QGridLayout, QHBoxLayout, QInputDialog, QLabel,
                                QLineEdit, QListWidget, QListWidgetItem, QMainWindow, QMenu, QMessageBox, QPlainTextEdit, QProgressBar, QPushButton,
                                QScrollArea, QSlider, QSplitter, QToolButton, QVBoxLayout, QWidget)
@@ -930,12 +930,29 @@ class MainWindow(QMainWindow):
         event.accept()
 
 
+def apply_theme(app) -> None:
+    """Ljust utseende även när datorn har mörkt läge; annars blir menyer och listor mörk text på mörk botten."""
+    app.setStyle("Fusion")
+    app.styleHints().setColorScheme(Qt.ColorScheme.Light)
+    palette = QPalette(QColor("#f6f7f8"))
+    text, muted = QColor("#1d2b33"), QColor("#9aa5ac")
+    for role in (QPalette.WindowText, QPalette.Text, QPalette.ButtonText, QPalette.ToolTipText, QPalette.HighlightedText):
+        palette.setColor(role, text)
+        palette.setColor(QPalette.Disabled, role, muted)
+    for role in (QPalette.Base, QPalette.ToolTipBase):
+        palette.setColor(role, QColor("#ffffff"))
+    palette.setColor(QPalette.AlternateBase, QColor("#eef1f3"))
+    palette.setColor(QPalette.Highlight, QColor("#cfe4ea"))
+    palette.setColor(QPalette.PlaceholderText, muted)
+    app.setPalette(palette)
+    app.setStyleSheet(STYLE)
+
+
 def run(config) -> int:
     from PySide6.QtCore import QLockFile
     app = QApplication(sys.argv[:1])
     app.setApplicationName("Accountant App")
-    app.setStyle("Fusion")
-    app.setStyleSheet(STYLE)
+    apply_theme(app)
     set_language(config["language"])
     lock = QLockFile(str(config.base / "app.lock"))
     if not lock.tryLock(200):
