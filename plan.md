@@ -142,7 +142,9 @@ Programmet byggs i Python med PySide6 (Qt 6). Det körs lokalt i ett eget fönst
 
 ### 2.2 – Installation via Git (B)
 
-Utvecklaren klonar Git-repot på måldatorn och kör installationsskriptet. Skriptet skapar en virtuell Python-miljö i `.venv`, installerar beroenden från `requirements.txt`, förbereder konfiguration och databas samt skapar en skrivbordsgenväg. Slutanvändaren ska kunna starta programmet utan terminal.
+Utvecklaren klonar Git-repot på måldatorn och kör installationsskriptet. Skriptet hämtar en egen Python till `.tools`, skapar en virtuell miljö i `.venv`, installerar låsta beroenden från `requirements.lock`, förbereder konfiguration och databas samt skapar en skrivbordsgenväg. Slutanvändaren ska kunna starta programmet utan terminal.
+
+På Windows kan slutanvändaren i stället köra installationsguiden `AccountantApp-Setup.exe`, som innehåller allt och inte behöver Git.
 
 | Funktion | Ubuntu | Windows |
 | --- | --- | --- |

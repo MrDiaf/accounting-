@@ -1,0 +1,96 @@
+# Bygger installationsguiden, provar den på en riktig Windows-dator och publicerar den när en tagg som v0.1.0 skickas upp.
+name: Windows setup
+on:
+  push:
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Taggen ska stämma med programmets version
+        if: github.ref_type == 'tag'
+        run: grep -qx "__version__ = \"${GITHUB_REF_NAME#v}\"" accountant/__init__.py
+      - run: ./install.sh
+      - run: sudo apt-get update -q && sudo apt-get install -qy nsis
+      - run: .venv/bin/python tools/build_installer.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: setup
+          path: dist/AccountantApp-Setup.exe
+          compression-level: 0
+          if-no-files-found: error
+
+  test-setup:
+    needs: build
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: setup
+      - name: Installera, starta, uppgradera och avinstallera
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $dir = "$env:LOCALAPPDATA\Programs\Accountant App"
+          $data = "$env:LOCALAPPDATA\AccountantApp"
+          function Setup { (Start-Process .\AccountantApp-Setup.exe /S -Wait -PassThru).ExitCode }
+
+          if (($code = Setup) -ne 0) { throw "Installationen gav felkod $code" }
+          Push-Location "$dir\app"
+          & "$dir\python\python.exe" -E -s -m accountant --check
+          if ($LASTEXITCODE -ne 0) { throw 'Kontrollen misslyckades' }
+          # Biblioteken ska komma från guiden, inte från det som råkar finnas på datorn.
+          & "$dir\python\python.exe" -E -s -c "import accountant, onnxruntime, pyclipper, psutil, sys; p = [m.path for m in psutil.Process().memory_maps() if m.path.lower().endswith('msvcp140.dll')]; print(p); sys.exit(not p or not all(sys.prefix.lower() in x.lower() for x in p))"
+          if ($LASTEXITCODE -ne 0) { throw 'Fel Visual C++-bibliotek' }
+          Pop-Location
+
+          $shell = New-Object -ComObject WScript.Shell
+          $link = $shell.CreateShortcut("$([Environment]::GetFolderPath('Desktop'))\Accountant App.lnk")
+          $app = Start-Process $link.TargetPath $link.Arguments -WorkingDirectory $link.WorkingDirectory -PassThru
+          Start-Sleep 20
+          $app.Refresh()
+          if ($app.HasExited -or -not $app.MainWindowTitle) { throw 'Programmet öppnade inget fönster' }
+          Write-Host "Fönster: $($app.MainWindowTitle)"
+
+          if ((Setup) -ne 2) { throw 'Guiden skrev över ett öppet program' }
+          Stop-Process $app.Id -Force
+          Start-Sleep 5
+          if (($code = Setup) -ne 0) { throw "Uppgraderingen gav felkod $code" }
+          if (-not (Get-ChildItem $data -Recurse -Filter 'pre-update-*.sqlite3')) { throw 'Databasen kopierades inte' }
+
+          Start-Process "$dir\Uninstall.exe" '/S', "_?=$dir" -Wait
+          if (Test-Path "$dir\python") { throw 'Programmet togs inte bort' }
+          if (-not (Test-Path $data)) { throw 'Bokföringen togs bort' }
+
+  test-scripts:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installera två gånger med install.cmd
+        run: |
+          foreach ($i in 1, 2) {
+              cmd /c "install.cmd < nul"
+              .venv\Scripts\python.exe -m accountant --check
+              if ($LASTEXITCODE -ne 0) { throw 'Kontrollen misslyckades' }
+          }
+
+  release:
+    if: github.ref_type == 'tag'
+    needs: [build, test-setup, test-scripts]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: setup
+      - run: gh release create "$GITHUB_REF_NAME" AccountantApp-Setup.exe --repo "$GITHUB_REPOSITORY" --title "Accountant App $GITHUB_REF_NAME" --notes "Ladda ner AccountantApp-Setup.exe och dubbelklicka."
+        env:
+          GH_TOKEN: ${{ github.token }}

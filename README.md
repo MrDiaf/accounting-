@@ -3,15 +3,24 @@
 Lokalt skrivbordsprogram som läser kvitton, fakturor och Z-rapporter, föreslår kontering med regler och exporterar till Excel.
 Ingen språkmodell används. Underlag och bokföring lämnar aldrig datorn.
 
-## Installera
+## Installera på Windows
 
-Kräver Python 3.12 eller nyare och Git. Internet behövs vid installation och uppdatering, inte vid användning.
+Ladda ner och dubbelklicka på **[AccountantApp-Setup.exe](https://github.com/MrDiaf/accounting-/releases/latest/download/AccountantApp-Setup.exe)**.
+Allt som behövs följer med. Datorn behöver varken Python, Git, internet eller administratörsrätt.
 
-| | Ubuntu 24.04 | Windows 11 (PowerShell) |
+- Guiden är inte signerad, så Windows kan visa "Windows skyddade datorn". Välj **Mer information → Kör ändå**.
+- Uppdatera genom att köra en nyare guide. Databasen kopieras först, och bokföringen ligger kvar.
+- Avinstallera under **Inställningar → Appar**. Bokföringen ligger kvar även då.
+
+## Installera från Git
+
+Kräver bara Git, och internet vid installation och uppdatering. Python hämtas till programmappen i rätt version; datorns egen Python används inte.
+
+| | Ubuntu 24.04 | Windows 11 |
 |---|---|---|
-| Installera | `./install.sh` | `powershell -ExecutionPolicy Bypass -File install.ps1` |
-| Starta | genvägen eller `./start.sh` | genvägen eller `start.ps1` |
-| Uppdatera | `./update.sh` | `powershell -ExecutionPolicy Bypass -File update.ps1` |
+| Installera eller reparera | `./install.sh` | dubbelklicka på `install.cmd` |
+| Starta | genvägen eller `./start.sh` | genvägen |
+| Uppdatera | `./update.sh` | dubbelklicka på `update.cmd` |
 
 Uppdateringen kopierar databasen, hämtar ny version från Git, installerar beroenden, migrerar databasen och kontrollerar resultatet.
 Äldre Word-filer (`.doc`) kräver att LibreOffice är installerat.
@@ -35,7 +44,7 @@ De ligger som standard på samma disk; välj gärna en extern disk under **Säke
 ## Utveckling
 
 ```bash
-.venv/bin/python -m pip install -r requirements-dev.txt
+.tools/uv-*/*/uv pip install -r requirements-dev.txt -c requirements.lock
 .venv/bin/python -m pytest -n 3                    # alla tester
 .venv/bin/python -m pytest -n 3 -m "not slow"      # utan OCR och LibreOffice
 ./start.sh --profile development                   # egen databas och röd banderoll
@@ -48,5 +57,12 @@ De ligger som standard på samma disk; välj gärna en extern disk under **Säke
 - `accountant/export`: Mall A och Mall B
 - `accountant/ui`: gränssnittet, med översättningar i `translations.json`
 - `tools/build_template_a.py`: bygger den tomma Mall A ur en ifylld arbetsbok och vägrar spara om privata uppgifter finns kvar
+
+Beroendenas exakta versioner står i `requirements.lock`. Kommandot som skapar filen på nytt står överst i den.
+
+### Ge ut en ny version
+
+Höj `__version__` i `accountant/__init__.py` och skicka upp en tagg med samma nummer: `git tag v0.1.0 && git push origin v0.1.0`.
+GitHub bygger då guiden, provar den på Windows och lägger ut den på länken ovan. Bygg den själv med `tools/build_installer.py`.
 
 Riktiga underlag hör hemma i `tests/private/`, som Git ignorerar.

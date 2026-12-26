@@ -12,3 +12,4 @@ python-docx>=1.1
 xlrd>=2.0
 cryptography>=43
 psutil>=6
+msvc-runtime>=14.44; sys_platform == "win32"
